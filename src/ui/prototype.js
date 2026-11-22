@@ -308,6 +308,14 @@ async function openPaper(paper, attachment, page) {
     button.setAttribute('role', 'tab'); button.setAttribute('aria-controls', 'reader-view');
     const close = btn('×', () => closeReader(id), 'tab-close');
     close.setAttribute('aria-label', '关闭 ' + title); close.title = '关闭标签';
+    tab.addEventListener('mousedown', event => {
+      if (event.button === 1) event.preventDefault();
+    });
+    tab.addEventListener('auxclick', event => {
+      if (event.button !== 1) return;
+      event.preventDefault();
+      void closeReader(id).catch(report);
+    });
     button.addEventListener('keydown', event => {
       if (event.key === 'Delete') { event.preventDefault(); void closeReader(id).catch(report); }
     });
