@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.0](https://github.com/aidea-labs/aidea-zotero-mcp/compare/v0.1.0...v0.2.0) (2026-11-22)
+
+
+### Features
+
+* close Zotero reader tabs with a middle click ([12edf75](https://github.com/aidea-labs/aidea-zotero-mcp/commit/12edf75dd5180953b159f5074ae90c7fd54928ac))
+
+
+### Bug Fixes
+
+* recover the first npm release after staging failure ([a692df7](https://github.com/aidea-labs/aidea-zotero-mcp/commit/a692df7e9271435ae20ee40af99fc7775605839e))
+
 ## 0.1.0 (2026-11-20)
 
 
